@@ -1,225 +1,99 @@
-# 🚀 GuidexCRM Solutions
+<div align="center">
 
-### AI-Powered CRM & Automation Systems
+<a href="https://guidexcrm.com"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=30&duration=3200&pause=900&color=FF7A59&center=true&vCenter=true&width=760&lines=GuidexCRM+Solutions;HubSpot+%C2%B7+GoHighLevel+%C2%B7+AI+Automation;Clean+data.+Working+automations.+Real+results." alt="GuidexCRM Solutions"></a>
 
+### We turn messy CRMs into clean data, working automations and dashboards that show real results.
 
-We help businesses automate lead conversion, streamline operations, and scale using CRM + AI.
+[![Book a Strategy Call](https://img.shields.io/badge/Book%20a%20Strategy%20Call-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)](https://guidexcrm.com)
+[![Website](https://img.shields.io/badge/guidexcrm.com-0b1f3a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://guidexcrm.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/guidexcrm-solutions/)
+[![Upwork](https://img.shields.io/badge/Upwork-Top%20Rated%20Agency-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/agencies/guidexcrmsolutions/)
+[![Email](https://img.shields.io/badge/contact%40guidexcrm.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@guidexcrm.com)
 
----
+| 🚀 **18+** projects | 🤝 **15+** clients | 🌍 **5** countries | 🏅 HubSpot-certified team |
+|:---:|:---:|:---:|:---:|
 
-![HubSpot](https://img.shields.io/badge/HubSpot-CRM-orange)
-![GoHighLevel](https://img.shields.io/badge/GHL-Automation-blue)
-![Zapier](https://img.shields.io/badge/Zapier-Integrations-yellow)
-![Twilio](https://img.shields.io/badge/Twilio-Communication-red)
-![AI](https://img.shields.io/badge/AI-NLP-green)
-## 📊 Our Impact
-
-| Clients | Projects | Automations | Satisfaction |
-|--------|---------|------------|--------------|
-| 10+ | 20+ | 100+ | 100% |
+</div>
 
 ---
 
-## 🚀 About GuidexCRM
+## 🧭 What we do
 
-GuidexCRM Solutions helps businesses transform their CRM platforms into scalable growth engines through automation, AI integrations, and intelligent workflow systems.
-
-We specialize in building advanced CRM automation systems, AI-powered communication agents, and sales optimization workflows that help businesses capture more leads, nurture prospects, and close deals faster.
-
-Our mission is simple: **turn your CRM into a revenue-driving system.**
-
----
-
-## 💼 What We Do:
-
-🤖 AI Voice Agents for Lead Qualification  
-💬 AI Chatbots for Customer Support
-
-🏢 HubSpot CRM Implementation & Optimization
-
-🏢 GoHighLevel (GHL) Automation Systems
-
-⚙️ CRM Workflow Automation  
-📈 Sales Funnel & Pipeline Automation  
-🔗 CRM Integrations & API Automation  
-🏢 Outbound Systems (Apollo + Instantly)  
-🧠 AI Automation & Smart Customer Engagement Systems  
+| | Service | What you get |
+|:---:|---|---|
+| 🟠 | **HubSpot implementation** | Sales, Marketing, Service, Content, Data and Revenue Hub setups, built from scratch or rescued |
+| 🧹 | **CRM audits & cleanup** | Property and workflow audits, deduplication, data hygiene, reporting leadership trusts |
+| 🔵 | **GoHighLevel systems** | Full GHL builds, account recovery, Stripe payments, HubSpot ↔ GHL migrations |
+| ⚙️ | **Workflow automation** | Make.com, n8n and Zapier connecting your CRM to the rest of your stack |
+| 🤖 | **AI agents** | AI voice agents that call, qualify and book, with a human in the loop where it matters |
+| 📈 | **Outbound systems** | Apollo, Instantly and LinkedIn lead-gen wired into your pipeline |
+| 🏥 | **Healthcare data** | Hands-on US healthcare data work across major EHR platforms |
 
 ---
 
-## 🧠 Platforms & Technologies
+## 📂 Featured case studies
 
-<p>
+> Client names are kept confidential.
 
-<img src="https://img.shields.io/badge/HubSpot-CRM-orange?style=for-the-badge&logo=hubspot&logoColor=white" />
-
-<img src="https://img.shields.io/badge/GoHighLevel-Automation-blue?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/OpenAI-AI-green?style=for-the-badge&logo=openai&logoColor=white" />
-
-<img src="https://img.shields.io/badge/Zapier-Automation-orange?style=for-the-badge&logo=zapier&logoColor=white" />
-
-<img src="https://img.shields.io/badge/Make-Automation-purple?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/API-Integrations-black?style=for-the-badge" />
-
-</p>
+| Case study | Platform | Outcome |
+|---|---|---|
+| [**HubSpot Sales Hub in one week**](https://github.com/GuidexCRM25/HubSpot-CRM-Sales-Hub-Implementation) | ![](https://img.shields.io/badge/-HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white) | Duplicates cut from ~1,300 to ~300 |
+| [**HubSpot + AI voice agent**](https://github.com/GuidexCRM25/hubspot-ai-automation-system) | ![](https://img.shields.io/badge/-HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white) ![](https://img.shields.io/badge/-AI%20Voice-111827?style=flat-square) | Leads called and qualified automatically |
+| [**Outbound engine for a SaaS company**](https://github.com/GuidexCRM25/crm-outbound-system-apollo-instantly) | ![](https://img.shields.io/badge/-HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white) ![](https://img.shields.io/badge/-Apollo%20%2B%20Instantly-6E44FF?style=flat-square) | Repeatable outbound, every reply tracked |
+| [**GoHighLevel system recovery**](https://github.com/GuidexCRM25/ghl-lead-flow-automation) | ![](https://img.shields.io/badge/-GoHighLevel-1E88E5?style=flat-square) | All lead sources centralised, no lead loss |
+| [**GHL + AI voice agent demo**](https://github.com/GuidexCRM25/ghl-ai-lead-management-demo-Live-DEMO) | ![](https://img.shields.io/badge/-GoHighLevel-1E88E5?style=flat-square) ![](https://img.shields.io/badge/-AI%20Voice-111827?style=flat-square) | Capture → call → qualify → book |
+| [**Human-approved AI sales system**](https://github.com/GuidexCRM25/Human-Approved-AI-Sales-System-build) | ![](https://img.shields.io/badge/-GoHighLevel-1E88E5?style=flat-square) ![](https://img.shields.io/badge/-AI-412991?style=flat-square) | AI speed with human control |
+| [**CRM rescue & governance**](https://github.com/GuidexCRM25/CRM-Rescue-Governance) | ![](https://img.shields.io/badge/-HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white) | Audit → cleanup → ongoing governance |
+| [**n8n lead extraction**](https://github.com/GuidexCRM25/Lead-extraction-with-n8n-integration) · [**Outlook automation**](https://github.com/GuidexCRM25/Outlook-E-mail-Automation) | ![](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) | Manual work replaced by workflows |
 
 ---
 
-## 📂 Featured Solutions
+## 🖱️ Try our live demos
 
-📞 AI Voice Agent for Lead Qualification  
-📊 HubSpot Automated Sales Pipeline  
-⚡ GoHighLevel Lead Automation System  
-💬 AI Chatbot for Customer Support  
-🔄 CRM Workflow Automation Engine  
+| | Demo | What you can click through |
+|:---:|---|---|
+| 🧪 | [**Three working CRM sample apps**](https://guidexcrm25.github.io/guidexcrm-portfolio1/) | Migrate messy data → build the CRM → onboard the client |
+| 📊 | [**Live CRM build showcase**](https://guidexcrm25.github.io/GuidexCRM_Portfolio/) | Dashboards, pipelines and records configured by industry |
+| 🛟 | [**CRM rescue & governance**](https://guidexcrm25.github.io/GuidexCRM_Portfolio/guidexcrm-rescue-governance.html) | Three portal rescues, from audit to ongoing governance |
 
----
-
-## 🌍 Industries We Serve
-
-🏠 Real Estate  
-📢 Marketing Agencies  
-💻 SaaS Companies  
-🛠 Service Businesses  
-🚀 Startups  
+<sub>All demo data is fictional.</sub>
 
 ---
 
-## 🏆 Our Case Studies
+## 🔄 How we work
 
-### 1-  🤖 AI Voice Agent for Lead Qualification
-An AI-powered voice assistant that automatically answers inbound calls, qualifies leads, and schedules appointments directly into the CRM.
-
-**Features**
-- AI voice conversations
-- Lead qualification logic
-- CRM integration
-- Appointment booking automation
-👉 Result: Implemented AI voice-based lead qualification to automate outbound engagement, resulting in faster response times, improved lead filtering, and reduced manual effort.
+```mermaid
+flowchart LR
+  A[1 · Strategy call]:::g --> B[2 · Audit]:::g --> C[3 · Plan & approval]:::g --> D[4 · Build & clean up]:::g --> E[5 · Train & hand over]:::g --> F[6 · Ongoing support]:::g
+  classDef g fill:#0b1f3a,stroke:#FF7A59,color:#fff;
+```
 
 ---
 
-### 2- ⚙️  Capital Gold Business (US)
-Custom automation workflows built inside HubSpot to streamline sales processes and automate follow-ups.
+## 🛠️ Our stack
 
-**Features**
-- Cleaned and optimized the HubSpot system
-- Built automation workflows with custom logic
-- Deployed AI voice calling agent (NLP-based)
-- Integrated Trustpilot with CRM
-  
-👉 Result: Faster follow-up, better lead qualification, improved pipeline visibility
-
-
----
-
-### 3-  💬 AI Customer Support Chatbot
-A smart chatbot designed to handle customer inquiries, book meetings, and capture leads.
-
-**Features**
-- AI conversation flows
-- CRM integration
-- Support automation
-- Lead capture
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
+![GoHighLevel](https://img.shields.io/badge/GoHighLevel-1E88E5?style=for-the-badge)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![Make](https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge&logo=make&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white)
+![Apollo](https://img.shields.io/badge/Apollo-6E44FF?style=for-the-badge)
+![Instantly](https://img.shields.io/badge/Instantly-2563EB?style=for-the-badge)
+![Airtable](https://img.shields.io/badge/Airtable-18BFFF?style=for-the-badge&logo=airtable&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ---
 
-### 4-  📊 GHL System Recovery Project
-We fixed and rebuilt the completely broken lead management and automation setup inside GoHighLevel.
+<div align="center">
 
-**Features**
-- Automated follow-ups
-  Fixed the broken GoHighLevel setup
-  Connected website, landing pages & social lead sources
-- Funnel automation
-- SMS/email sequences
-- Lead pipeline tracking
-- Centralized all leads into one system
+### Have a CRM that isn't pulling its weight?
 
-- 👉 Result: No lead leakage + improved visibility
-  
- ---
+[![Book a Strategy Call](https://img.shields.io/badge/Book%20a%20Strategy%20Call%20%E2%86%92-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)](https://guidexcrm.com)
 
-- ### 5-  📊 SaaS Company
-- Built HubSpot from scratch
-- Created advanced custom properties & workflows
-- Set up outbound system using Apollo + Instantly
-  
-👉 Result: Scalable outbound system + structured CRM
----
+<sub>Founded by Nirmal Singh · Ghaziabad, India · Serving clients in the US, UK, Australia, Europe and India</sub>
 
-### 6. Real Estate Firm
-- Implemented HubSpot CRM from scratch
-- Built pipelines and automation workflows
-- Reduced manual processes
-
-👉 Result: Smooth operations and better lead tracking. Implemented CRM automation that reduced manual follow-ups by **80%** and increased lead response time by **5x faster**
-
-
-- ---
-
-## 🏆 Case Studies
-
-| Project | Description | Result |
-|--------|------------|--------|
-| Capital Gold | AI Voice + HubSpot | Better qualification |
-| Oncology Clinic | CRM + Twilio | Structured data |
-| SaaS Company | CRM + Outbound | Scalable system |
-| Real Estate | CRM Setup | Smooth ops |
-| GHL Project | Lead Flow | No lead loss |
-
-
-
----
-
-## 🧠 Our Approach
-
-At GuidexCRM Solutions, We don’t just implement tools.
-
-We build **end-to-end systems** that:
-✔ Capture more leads  
-✔ Automate sales follow-ups  
-✔ Reduce manual CRM work  
-✔ Improve customer engagement  
-✔ Scale sales operations with AI automation 
-✔ qualify prospects
-✔ drive conversions
-
-Our AI-driven approach is designed to turn **customer data into predictable revenue growth.**
-
----
-
-## 📫 Connect With Us
-
-<p align="left">
-
-<a href="https://guidexcrm.com" target="_blank">
-<img src="https://img.shields.io/badge/Website-GuidexCRM-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-</a>
-
-<a href="mailto:contact@guidexcrm.com">
-<img src="https://img.shields.io/badge/Email-contact@guidexcrm.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/company/guidexcrm-solutions/">
-<img src="https://img.shields.io/badge/LinkedIn-GuidexCRM-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.upwork.com/agencies/guidexcrmsolutions/">
-<img src="https://img.shields.io/badge/Upwork-Hire%20Us-6FDA44?style=for-the-badge&logo=upwork&logoColor=white"/>
-</a>
-
-<a href="https://slack.com/">
-<img src="https://img.shields.io/badge/Slack-Community-4A154B?style=for-the-badge&logo=slack&logoColor=white"/>
-</a>
-
-</p>
-
-
----
-
-<p align="center">
-Helping businesses automate smarter, sell faster, and scale faster.
-</p>
+</div>
